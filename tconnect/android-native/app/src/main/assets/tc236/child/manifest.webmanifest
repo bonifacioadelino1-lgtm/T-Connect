@@ -14,21 +14,27 @@
   ],
   "prefer_related_applications": false,
   "orientation": "portrait",
-  "background_color": "#06101b",
-  "theme_color": "#06101b",
+  "background_color": "#1b0a0e",
+  "theme_color": "#1b0a0e",
   "categories": [
     "safety",
     "utilities"
   ],
   "icons": [
     {
-      "src": "../assets/icons/minha-emergencia-192.png",
+      "src": "../assets/icons/apple-touch-icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../assets/icons/tconnect-logo-red-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "../assets/icons/minha-emergencia-512.png",
+      "src": "../assets/icons/tconnect-logo-red-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
